@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment
+.env
+venv/
+.venv/
+
+# Vector database
+faiss_index/
+
+# Chat history
+chat_history/
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

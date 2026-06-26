@@ -1,0 +1,9 @@
+#requirements.txt
+streamlit
+langchain
+langchain-community
+langchain-groq
+groq
+faiss-cpu
+sentence-transformers
+pypdf
